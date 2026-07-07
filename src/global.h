@@ -9,13 +9,13 @@
 #include "inc/affichage.h"
 
 // DISPLAY
-#define SCREEN_LENGTH 1500
-#define SCREEN_HEIGHT 1000
+#define SCREEN_LENGTH 1000
+#define SCREEN_HEIGHT 700
 #define BORD_GAUCHE 10
 #define BORD_DROIT SCREEN_LENGTH - 10
 
 // INVADERS
-#define NB_INVADERS 80
+#define NB_INVADERS 50
 #define LIGNES 10
 #define INVADERS_LIVES 3
 #define VITESSE_ANIMATION 50
