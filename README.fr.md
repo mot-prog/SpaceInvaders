@@ -48,7 +48,7 @@ make clean && make
 
 Le jeu est jouable au clavier ou à la manette (détectée automatiquement au démarrage).
 
-| Action               | Clavier | Manette (à configurer) |
+| Action               | Clavier | Manette (feature) |
 | -------------------- | ------- | ---------------------- |
 | **Aller à gauche**   | `Q`     | Joystick gauche        |
 | **Aller à droite**   | `D`     | Joystick droit         |
