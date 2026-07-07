@@ -47,7 +47,7 @@ make clean && make
 
 The game is playable with both a keyboard and a controller (automatically detected at launch).
 
-| Action         | Keyboard | Controller (Custom mapping) |
+| Action         | Keyboard | Controller (feature) |
 | -------------- | -------- | --------------------------- |
 | **Move left**  | `Q`      | Left Joystick               |
 | **Move right** | `D`      | Right Joystick              |
